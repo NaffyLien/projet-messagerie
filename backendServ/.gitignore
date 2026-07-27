@@ -1,0 +1,87 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Fichiers de logs
+*.log
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Base de données SQLite
+*.db
+*.sqlite3
+
+# Cache Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Uvicorn
+*.pid
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*.swo
+
+# Dossiers de tests temporaires
+.tox/
+.nox/
+
+# Documentation générée
+site/
+
+# Fichiers de configuration locaux
+.local/
+
+# Secrets
+secrets.json
+*.pem
+*.key
+
+# Si vous utilisez Poetry
+poetry.lock
+
+# Si vous utilisez Pipenv
+Pipfile.lock
+
+# Si vous utilisez Hatch
+.hatch/
+
+# Si vous utilisez uv
+.uv/
